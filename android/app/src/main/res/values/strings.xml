@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Aether AI</string>
+    <string name="hint_message">Message Aether…</string>
+    <string name="send">Send</string>
+    <string name="voice_input">Voice input</string>
+    <string name="attach_file">Attach file</string>
+    <string name="new_chat">New chat</string>
+    <string name="login">Log in</string>
+    <string name="register">Create account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+</resources>
